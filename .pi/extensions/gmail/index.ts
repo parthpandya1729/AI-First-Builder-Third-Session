@@ -1,8 +1,12 @@
 import type { ExtensionAPI } from "@mariozechner/pi-coding-agent";
 import { Type } from "@sinclair/typebox";
+import { config as loadEnv } from "dotenv";
 import { ImapFlow } from "imapflow";
 import nodemailer from "nodemailer";
 import { simpleParser } from "mailparser";
+import path from "node:path";
+
+loadEnv({ path: path.resolve(process.cwd(), ".env") });
 
 type GmailConfig = {
   user: string;
