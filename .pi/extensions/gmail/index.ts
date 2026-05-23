@@ -46,7 +46,7 @@ type SendParams = {
 
 function getConfig(): GmailConfig {
   const user = process.env.GMAIL_USER?.trim();
-  const appPassword = process.env.GMAIL_APP_PASSWORD?.trim();
+  const appPassword = process.env.GMAIL_APP_PASSWORD?.replace(/\s+/g, "").trim();
 
   if (!user) {
     throw new Error("Missing GMAIL_USER environment variable.");
