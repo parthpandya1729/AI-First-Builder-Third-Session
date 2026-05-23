@@ -1,0 +1,13 @@
+{
+  "name": "pi-gmail-extension",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Pi extension for Gmail search, read, and send using IMAP/SMTP and a Gmail app password.",
+  "license": "MIT",
+  "dependencies": {
+    "@sinclair/typebox": "^0.34.41",
+    "imapflow": "^1.0.190",
+    "mailparser": "^3.7.4",
+    "nodemailer": "^6.9.16"
+  }
+}
